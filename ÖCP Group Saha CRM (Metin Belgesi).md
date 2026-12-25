@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ÖCP Group Saha CRM</title>
+  <title>ÖCP Group Asistan</title>
   <style>
     :root { --navy:#0f2342; --blue:#1d4ed8; --bg:#f1f5f9; --card:#fff; --line:#cbd5e1; --line-light:#e2e8f0; --text:#0f172a; --muted:#64748b; }
     * { box-sizing:border-box; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
